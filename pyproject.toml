@@ -1,0 +1,11 @@
+[project]
+name = "google-adk-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=1.13.0",
+    "google-cloud-bigquery>=3.36.0",
+    "python-docx>=1.2.0",
+]
